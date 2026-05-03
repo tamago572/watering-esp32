@@ -21,7 +21,7 @@
         },
         {
             "name": "Arduino",
-            "compilerPath": "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2511\\bin\\riscv32-esp-elf-g++",
+            "compilerPath": "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2601\\bin\\riscv32-esp-elf-g++",
             "compilerArgs": [
                 "-MMD",
                 "-w",
@@ -30,23 +30,23 @@
             ],
             "intelliSenseMode": "gcc-x64",
             "includePath": [
-                "C:\\Users\\bunbun\\Desktop\\watering-esp32",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32c6-libs\\3.3.7\\qio_qspi\\include",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.7\\cores\\esp32",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.7\\variants\\XIAO_ESP32C6",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.7\\libraries\\WiFi\\src",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.7\\libraries\\Network\\src",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.7\\libraries\\HTTPClient\\src",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.7\\libraries\\NetworkClientSecure\\src",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2511\\riscv32-esp-elf\\include\\c++\\14.2.0",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2511\\riscv32-esp-elf\\include\\c++\\14.2.0\\riscv32-esp-elf",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2511\\riscv32-esp-elf\\include\\c++\\14.2.0\\backward",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2511\\lib\\gcc\\riscv32-esp-elf\\14.2.0\\include",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2511\\lib\\gcc\\riscv32-esp-elf\\14.2.0\\include-fixed",
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2511\\riscv32-esp-elf\\include"
+                "C:\\Users\\bunbun\\Documents\\watering-esp32",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32c6-libs\\3.3.8\\qio_qspi\\include",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8\\cores\\esp32",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8\\variants\\XIAO_ESP32C6",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8\\libraries\\WiFi\\src",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8\\libraries\\Network\\src",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8\\libraries\\HTTPClient\\src",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8\\libraries\\NetworkClientSecure\\src",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2601\\riscv32-esp-elf\\include\\c++\\14.2.0",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2601\\riscv32-esp-elf\\include\\c++\\14.2.0\\riscv32-esp-elf",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2601\\riscv32-esp-elf\\include\\c++\\14.2.0\\backward",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2601\\lib\\gcc\\riscv32-esp-elf\\14.2.0\\include",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2601\\lib\\gcc\\riscv32-esp-elf\\14.2.0\\include-fixed",
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-rv32\\2601\\riscv32-esp-elf\\include"
             ],
             "forcedInclude": [
-                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.7\\cores\\esp32\\Arduino.h"
+                "C:\\Users\\bunbun\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8\\cores\\esp32\\Arduino.h"
             ],
             "cStandard": "c11",
             "cppStandard": "c++11",

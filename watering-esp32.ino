@@ -37,8 +37,14 @@ void setup() {
   // 水やり
   esp_sleep_wakeup_cause_t wakeup_reason = esp_sleep_get_wakeup_cause();
   if (wakeup_reason == ESP_SLEEP_WAKEUP_TIMER) {
-    digitalWrite(POMP_MOSFET_PIN, HIGH);
-    delay(10000); // 10秒間水やり
+    if (is_soil_dry()) {
+      Serial.println("Soil is dry, watering...");
+      digitalWrite(POMP_MOSFET_PIN, HIGH);
+      delay(10000); // 10秒間水やり
+    } else {
+      Serial.println("Soil is not dry, skipping watering.");
+      return; // 水やり不要ならここで終了
+    }
   } else {
     Serial.println("Not waking up from timer, skipping watering.");
   }
@@ -88,4 +94,16 @@ uint32_t calc_next_watering_time() {
   }
 
   return min_diff;
+}
+
+bool is_soil_dry() {
+  // 土壌湿度センサーの値を読み取る
+  int humidity_value = analogRead(HUMIDITY_SENSOR_PIN);
+  Serial.print("Humidity Value: ");
+  Serial.println(humidity_value);
+
+  // 湿度の閾値を設定（例: 500以下は乾燥とみなす）
+  const int HUMIDITY_THRESHOLD = 500;
+
+  return humidity_value <= HUMIDITY_THRESHOLD;
 }
